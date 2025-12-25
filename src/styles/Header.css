@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+.header {
+  width: 100%;                
+  max-width: 414px;            
+  height: 60px;
+  background-color: #034EA2;
+  display: flex;
+  align-items: center;
+  margin: 0 auto;              
+}
+
+.header h1 {
+  margin-left: 16px;
+  font-family: "Jost", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;            
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.fa-solid.fa-arrow-left.fa-xl{
+  color: #FFFFFF;
+  margin-left: 20px;
+  cursor: pointer;
+  font-size: 26px;
+}

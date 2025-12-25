@@ -1,0 +1,134 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 24px;
+}
+
+/* Input */
+.AddTaskInput {
+    width: 100%;
+    max-width: 366px;
+    height: 40px;
+    margin-top: 30px;
+    border-radius: 3px;
+    border: 1px solid #DDDDDD;
+    color: #66676B;
+}
+
+/* Textarea */
+.TextArea {
+    width: 100%;
+    max-width: 366px;
+    height: 71px;
+    margin-top: 10px;
+    border-radius: 3px;
+    border: 1px solid #DDDDDD;
+    background-color: #FFFFFF;
+    font-family: "jost",sans-serif;
+}
+
+/* Button container */
+.parent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+/* Cancel button */
+.cancle {
+    width: 110px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid #034EA2;
+    color: #034EA2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Update button */
+.Update {
+    width: 110px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid #034EA2;
+    background-color: #034EA2;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+.dropdown-wrapper {
+  width: 100%;
+  max-width: 366px;
+  /* margin-left: 24px; */
+  margin-top: 16px;
+  position: relative;
+}
+
+.dropdown-field {
+  height: 30px;
+  border: 1px solid #dddddd;
+  border-radius: 3px;
+  padding: 0 10px;
+   
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  cursor: pointer;
+  background: #fff;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #66676b;
+  font-size: 13px;
+}
+
+.arrow {
+  color: #034ea2;
+  transition: transform 0.3s ease;
+}
+
+/* .arrow.up { */
+  /* transform: rotate(180deg); */
+/* } */
+
+.dropdown-list {
+  position: absolute;
+  top: 36px;
+  left: 0;
+  width: 100%;
+
+  background: #fff;
+  border: 1px solid #dddddd;
+  border-radius: 3px;
+  z-index: 10;
+}
+
+.dropdown-item {
+  height: 36px;
+  padding: 0 10px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background: #f3f6f9;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}

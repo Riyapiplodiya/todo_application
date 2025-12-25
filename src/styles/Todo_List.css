@@ -1,0 +1,12 @@
+.div {
+  width: 100%;
+  max-width: 386px;
+  min-height: 434px;
+
+  margin: 16px auto;
+  /* padding: 12px; */
+
+  /* border: 2px solid black; */
+  box-sizing: border-box;
+}
+

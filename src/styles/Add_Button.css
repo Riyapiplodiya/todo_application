@@ -1,0 +1,24 @@
+.button {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #034EA2;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+
+}
+.button:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+

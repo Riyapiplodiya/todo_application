@@ -1,0 +1,150 @@
+.Accordion {
+  width: 100%;
+  max-width: 352px;
+  height: 40px;
+  /* position: relative; */
+
+  margin: 1em auto;
+  padding: 0 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: #F3F6F9;
+  border: 1px solid #F3F6F9;
+  border-radius: 5px;
+  color: #312e2f;
+  cursor: pointer;
+}
+
+/* Text */
+.accordion-text {
+  font-family: "Lato", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.accordion-arrow {
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s ease;
+  color: #034EA2;
+}
+
+/* false / closed = down */
+.Accordion .accordion-arrow {
+  transform: rotate(180deg);
+}
+
+/* true / open = up */
+.Accordion.active .accordion-arrow {
+  transform: rotate(0deg);
+}
+.task-card {
+  display: flex;
+  align-items: stretch;
+  gap: 12px;
+  background: #FFFFFF;
+  padding: 12px;
+  /* border-radius: 4px; */
+  /* margin-top: 8px; */
+  border-bottom:1px solid #DDDDDD;
+
+
+
+}
+.task-card:hover{
+  background-color: #F7F7F7;
+}
+
+
+/* Clock icon */
+.task-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #034ea2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #034ea2;
+}
+
+/* Center text */
+.task-content {
+  flex: 1;
+}
+
+.task-title {
+  color: #034ea2;
+  margin-top: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "jost",sans-serif;
+}
+
+.task-desc {
+  color: gray;
+  font-size: 13px;
+  /* margin-top: 2%; */
+  font-weight: 400;
+  font-family: "jost",sans-serif;
+}
+
+.task-date {
+  font-size: 11px;
+  margin-top: 9%;
+  color: gray;
+}
+
+/* Right side */
+.task-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between; 
+  color:#231F20;
+  /* gap: 6px; */
+  /* min-width: 90px; */
+}
+
+.status {
+  display: flex;       
+  align-items: center; 
+  gap: 6px;           
+  font-size: 12px;
+  /* font-weight: 400; */
+  white-space: nowrap; 
+}
+.status .dot {
+  font-size: 14px;
+  line-height: 0.5;
+  margin: 0;
+}
+
+/* Status colors */
+.status .dot {
+  color: gray;
+}
+
+/* Status based dot colors */
+.status.in-progress .dot {
+  color: orange;
+}
+
+.status.pending .dot {
+  color: #d2cccc;
+}
+
+.status.complete .dot {
+  color: green;
+ }
+
+.iconss{
+  width: 100%;
+  margin-top: 50%;
+}
+.iconss .delete{
+  float: right;
+}

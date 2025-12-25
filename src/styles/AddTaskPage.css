@@ -1,0 +1,103 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 24px;
+    margin-top: 8%;
+}
+
+/* Input */
+.AddTaskInput {
+    width: 100%;
+    max-width: 366px;
+    height: 50px;
+    /* margin-top: 100%; */
+    border-radius: 3px;
+    border: 1px solid #DDDDDD;
+    font-family: "jost",sans-serif;
+    color: #66676B;
+   
+}
+
+.AddTaskInput1 {
+    width: 100%;
+    max-width: 366px;
+    height: 50px;
+    /* margin-top: 100%; */
+    border-radius: 3px;
+    border: 1px solid #DDDDDD;
+    font-family: "jost",sans-serif;
+    color: #66676B;
+    
+}
+.AddTaskInput:focus {
+    border: 2px solid #034EA2;
+    outline: none;
+}
+
+.error {
+    border: 2px solid red !important;
+}
+
+/* .AddTaskInput1 {
+    width: 100%;
+    max-width: 366px;
+    height: 50px;
+    /* margin-top: 100%; */
+    /* border-radius: 3px;
+    border: 1px solid #f40707;
+    font-family: "jost",sans-serif;
+    color: #66676B; */
+/* } */ */
+
+/* Textarea */
+.TextArea {
+    width: 100%;
+    max-width: 366px;
+    height: 60%;
+    margin-top: 35px;
+    border-radius: 3px;
+    border: 1px solid #DDDDDD;
+    background-color: #FFFFFF;
+}
+
+/* Button container */
+.parent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    gap: 10px;
+}
+
+/* Cancel button */
+.cancle {
+    width: 110px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid #034EA2;
+    color: #034EA2;
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Add button */
+.Add {
+    width: 110px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid #034EA2;
+    background-color:#034EA2;
+    opacity: 0.5;
+    color: #FFFFFF;
+    font-weight: bold;
+    cursor: not-allowed;
+}
+.Add:hover{
+    cursor: pointer;
+    opacity: 1;
+    background-color:#034EA2;
+}

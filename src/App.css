@@ -1,0 +1,19 @@
+.app-container {
+  position: relative;
+  width: 100%;
+  max-width: 414px;          /* mobile design width */
+  min-height: 100dvh;        /* better mobile support */
+
+  margin: 0 auto;
+  background-color: white;
+
+  display: flex;
+  flex-direction: column;
+  border: 2px solid white;
+}
+.main-container{
+  border: 2px solid white;
+  display: flex;
+  justify-content: center;
+  background-color:beige;
+}
